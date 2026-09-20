@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forms</title>
+  </head>
+  <body>
+    <h1>Form practice</h1>
+
+      <form action="http://localhost:8000/register" method="POST">
+      <fieldset>
+        <legend>User Information</legend>
+        <br />
+
+        <table cellspacing="10px">
+          <tr>
+            <td><label for="firstname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                id="firstname"
+                name="firstname"
+                placeholder="ex. Sunil"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="surname">Surname</label></td>
+            <td>
+              <input
+                type="text"
+                id="surname"
+                name="surname"
+                placeholder="Khadka"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="phno">Mobile Number</label></td>
+            <td>
+              <input type="tel" id="phno" name="phno" placeholder="8296145774" required/>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input type="email" id="email" name="email" placeholder="khadkasunil107@gmail.com" required/>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input type="password" id="password" name="password" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="confirmPassword">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">Date of Birth</label></td>
+            <td>
+              <input type="date" id="dob" name="dob" />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td>
+              <input type="number" id="age" name="age" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Gender</td>
+            <td>
+              <input type="radio" id="male" name="gender" value="M" />
+              <label for="male">Male</label>
+
+              <input type="radio" id="female" name="gender" value="F" />
+              <label for="female">Female</label>
+
+              <input type="radio" id="others" name="gender" value="O" />
+              <label for="others">Others</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country">Select Country</label></td>
+            <td>
+              <select id="country" name="country">
+                <option value="india">India</option>
+                <option value="nepal">Nepal</option>
+                <option value="usa">USA</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="file">Upload Picture</label></td>
+            <td>
+              <input type="file" id="file" name="file" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <button type="reset">Reset</button>
+              <button type="submit">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+    <br>
+    <br>
+
+    <form action="http://localhost:8000/course" method="POST">
+    <fieldset>
+      <legend>Courses Details</legend>
+        <table cellspacing="10px">
+        <tr>
+          <td><label for="" name="">Select Course</label></td>
+          <td>
+            <select name="course" id="">
+              <option value="java">Java Full Stack</option>
+              <option value="py">python</option>
+              <option value="cpp">c++</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="">Delivery mode</label></td>
+          <td>
+            <input type="radio" name="delivery" id="" value="on" />online
+            <input type="radio" name="delivery" id="" value="off" checked/>offline
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="">Institute Name</label></td>
+          <td><input type="text" name="iname" id="" placeholder="THOPSTECH"/></td>
+        </tr>
+
+        <tr>
+          <td><label for="">Comments</label></td>
+          <td>
+            <textarea name="comments" id="" rows="8" cols="20" placeholder="Type here"></textarea>
+          </td>
+        </tr> 
+
+        <tr>
+            <td><button type="reset">Reset</button>
+            <button type="submit">Submit</button></td>
+        </tr>
+        
+        </table>
+    
+      </form>
+    </fieldset>
+  </body>
+</html>
