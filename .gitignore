@@ -4,3 +4,4 @@ audio.aud.mp3
 backend/server.js
 backend/package.json
 backend/package-lock.json
+node_modules/
