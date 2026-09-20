@@ -1,15 +1,17 @@
 const express = require("express");
-const mysql = require("mysql2");
 const app = express();
+require("dotenv").config();
+
+const mysql = require("mysql2");
 
 app.use(express.urlencoded({ extended: true }));
 
 // MySQL connection
 const db = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "Ioedharan@01",
-  database: "course_db",
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME,
 });
 
 // Check database connection

@@ -1,2 +1,6 @@
 video/newVid.mp4
 audio.aud.mp3
+.env
+backend/server.js
+backend/package.json
+backend/package-lock.json
