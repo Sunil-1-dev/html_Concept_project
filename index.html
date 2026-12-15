@@ -1,222 +1,314 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HTML Project</title>
-  <link rel="stylesheet" href="styleMain.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>HTML Project | K. Sunil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styleMain.css">
 </head>
 
 <body>
-  <header>
-    <table border="1" width="100%" height="120">
-      <tr>
-        <td width="30%" align="center">
-          <img src="images3/logo.png" width="65" alt="Logo" />
-          <br /><br />
-          Website built by K.SUNIL
-        </td>
 
-        <td class="navigation" width="70%" align="right">
-          <a href="#about">About</a>
-          <span>|</span>
-          <a href="#why-html">Why HTML?</a>
-          <span>|</span>
-          <a href="#projects">Projects</a>
-          <span>|</span>
-          <a href="#website">Website</a>
-          <span>|</span>
-          <a href="#location">Location</a>
-        </td>
-      </tr>
-    </table>
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <div class="brand">
+      <img src="images3/logo.png" alt="THOPSTECH Logo">
+      <span>Website built by K. SUNIL</span>
+    </div>
+
+    <nav class="navigation">
+      <a href="#about">About</a>
+      <a href="#why-html">Why HTML?</a>
+      <a href="#projects">Projects</a>
+      <a href="#website">Website</a>
+      <a href="#location">Location</a>
+    </nav>
+
   </header>
 
-  <section class="content">
-    <p id="ed">EDTECH EXCELLENCE 🚀</p>
-    <br>
-    <h2>Master HTML with THOPSTECH</h2>
-    <p>Begin your web development journey with foundation of the internet.</p>
-    <p>Learn HTML from trainer Sunaina and build real-world projects.</p>
-    <br />
-    <span class="project-link">
-      [<a href="#projects">👉 View My Projects</a>]
-    </span>
-    <span class="learn-link"> [<a href="#why-html">Why Learn HTML?</a>] </span>
 
-    <table border="1" width="60%" height="130">
-      <tr>
-        <td width="30%" align="center">
-          <p>6+</p>
+  <!-- HERO SECTION -->
+  <main>
+
+    <section class="content">
+
+      <p class="eyebrow" id="ed">EDTECH EXCELLENCE 🚀</p>
+
+      <h1>Master HTML with THOPSTECH</h1>
+
+      <p>Begin your web development journey with the foundation of the internet.</p>
+
+      <p>Learn HTML from trainer Sunaina and build real-world projects.</p>
+
+      <div class="hero-buttons">
+        <a class="project-link" href="#projects">👉 View My Projects</a>
+        <a class="learn-link" href="#why-html">Why Learn HTML?</a>
+      </div>
+
+      <div class="stats">
+
+        <div class="stat-card">
+          <h2>6+</h2>
           <p>PROJECTS BUILT</p>
-        </td>
+        </div>
 
-        <td width="30%" align="center">
-          <p>100%</p>
-          <p>Pure HTML</p>
-        </td>
-        <td width="30%" align="center">
-          <p>♾️</p>
+        <div class="stat-card">
+          <h2>100%</h2>
+          <p>PURE HTML</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>♾️</h2>
           <p>POSSIBILITY</p>
-        </td>
-      </tr>
-    </table>
-  </section>
-  <hr id="why-html" />
+        </div>
 
-  <section class="course">
-    <p class="line">ABOUT THE COURSE</p>
-    <h1>What is HTML?</h1>
+      </div>
 
-    <table border="1" width="70%" height="130">
-      <tr>
-        <td width="20%" align="center">
-          <img src="images3/web.png" height="80" width="80" alt="HTML Logo" />
-          <br />
-          <br>
-          <br>
-          <img src="images3/tag.png" alt="tag" height="80" width="80" />
-        </td>
+    </section>
 
-        <td width="80%" align="center">
+
+    <!-- ABOUT HTML -->
+    <section class="course" id="about">
+
+      <p class="line">ABOUT THE COURSE</p>
+
+      <h2 id="why-html">What is HTML?</h2>
+
+      <div class="course-container">
+
+        <div class="course-images">
+          <img src="images3/web.png" alt="Web development">
+          <img src="images3/tag.png" alt="HTML tag">
+        </div>
+
+        <div class="course-details">
+
           <h2>HYPER TEXT MARKUP LANGUAGE</h2>
-          <p>Hyper Text Markup Language
-            HTML is the backbone of every website on the internet. It's a markup language that defines the
-            strucuture and content of web pages. Every website you visit - from Google to Instagram, from e-
-            comerce stores to online banking portals-is built upon HTML. </p>
+
           <p>
-            At THOPSTECH, we believe in learning by doing. Under the guidance of Trainer Sunaina Mam,
-            you'll not only understand HTML concepts but also apply them through hands-on experience.
+            HTML stands for Hyper Text Markup Language.
+            HTML is the backbone of every website on the internet.
+            It's a markup language that defines the structure and
+            content of web pages. Every website you visit - from
+            Google to Instagram, from e-commerce stores to online
+            banking portals - is built upon HTML.
           </p>
-          <table border="1" width="80%" height="130">
-            <tr>
-              <td align="center">
-                <p>&#10004 Sementic Elements</p>
-              </td>
 
-              <td align="center">
-                <p>&#10004 Forms and Input</p>
-              </td>
-              <td align="center">
-                <p>&#10004 Tables and Lists</p>
-              </td>
-              <td align="center">
-                <p> &#10004 Multimedia</p>
-              </td>
-            </tr>
-          </table>
-        </td>
-
-      </tr>
-    </table>
-  </section>
-  <hr id="projects" />
-  <section class="projects">
-    <h2>My HTML Projects</h2>
-    <p>Explore different Projects built during my HTML learning journey.</p>
-    <table border="1" width="80%" cellspacing="40" cellpadding="40">
-      <tr>
-        <td align="center">
-          <img src="images3/multi.png" height="80" width="80" alt="Project 1" />
-          <hr>
-          <p>Project 1</p>
-          <h4>Multimedia Blog</h4>
-          <p>Tags:audia,video,src,img,<br>pre,controls,loop,strong</p>
-          <a href="index1.html"> &#10132; click here</a>
-        </td>
-
-        <td align="center">
-          <img src="images3/webtech.jpeg" height="80" width="80" alt="Project 1" />
-          <br />
-          <hr>
-          <p>Project 2</p>
-          <h4>Web Technologies</h4>
-          <p>Tags:ol,ul,dl,dt,nested</p>
-          <a href="list.html"> &#10132; click here</a>
-        </td>
-
-        <td align="center">
-          <img src="images3/time.png" height="80" width="80" alt="Project 1" />
-          <br />
-          <hr>
-          <p>Project 3</p>
-          <h4>Course Time Table</h4>
-          <p>Tags:table,caption,tr,th,rowspan,<br>colspan,border,cellpadding,cellspacing</p>
-          <a href="test.html"> &#10132; click here</a>
-        </td>
-      </tr>
-
-      <tr>
-        <td align="center">
-          <img src="images3/portfolio.jpeg" height="80" width="80" alt="Project 1" />
-          <br />
-          <hr>
-          <p>Project 4</p>
-          <h4>Developer Portfolio</h4>
-          <p>Tags:nav,section,blockquote,cite , footer,mark,<br>sup,sub
+          <p>
+            At THOPSTECH, we believe in learning by doing.
+            Under the guidance of Trainer Sunaina Mam,
+            you'll not only understand HTML concepts but also
+            apply them through hands-on experience.
           </p>
-          <a href="https://github.com/sunil-1-dev"> &#10132; click here</a>
-        </td>
 
-        <td align="center">
-          <img src="images3/form.jpeg" height="80" width="80" alt="Project 1" />
-          <br />
-          <hr>
-          <p>Project 5</p>
-          <h4>Course Registration Form</h4>
-          <p>Tags:form,fieldset,legend,label,input <br>
-            select,option,textarea</p>
-          <a href="frontend/forms.html"> &#10132; click here</a>
-        </td>
+          <div class="feature-list">
 
-        <td align="center">
-          <img src="images3/travel.jpeg" height="80" width="80" alt="Project 1" />
-          <br />
-          <hr>
-          <p>Project 6</p>
-          <h4>Travel Guide</h4>
-          <p>Tags:header,nav,main,article,footer<br>iframe,img,form,input</p>
-          <a href="html_proj1.html"> &#10132; click here</a>
-        </td>
-      </tr>
-    </table>
-    <hr>
-  </section>
+            <div>✔ Semantic Elements</div>
+            <div>✔ Forms and Input</div>
+            <div>✔ Tables and Lists</div>
+            <div>✔ Multimedia</div>
 
-  <section class="carrer">
-    <h2>Ready to Start Your Web Development Journey?</h2>
-    <p>Join ThopsTech Carrer Solutions today and learn HTML from the best.</p>
-    <p>Your Journey to become a web developer starts here!</p>
-    <a href="#projects">🚀Explore My Projects</a>
-  </section>
-  <hr id="website" />
-  <section class="showcase">
-    <p class="line">THOPSTECH SHOWCASE</p>
-    <H2>Official THOPSTECH CARRER SOLUTIONS Website</H2>
-    <p>Visit the official website to explore courses and more:</p>
-    <table border="1" width="70%" height="130">
-      <tr>
-        <td>
-          <img id="logo" src="images3/logo.png" alt="logo" height="100" width="100">
-          <br>
-          <p style="font-family: cursive;">Gamify Learning,Simplify Employement</p>
-          <a id="a" href="https://thopstech.in/" target="_blank">👉Visit Official THOPSTECH Website</a>
-        </td>
+          </div>
 
-      </tr>
+        </div>
 
-    </table>
-  </section>
-  <hr id="location" />
-  <section class="location">
-    <p class="line">FIND US</p>
-    <h2>THOPSTECH CARRER SOLUTIONS</h2>
-    <p>Find us on the map:</p>
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.221556893606!2d77.69834437478053!3d12.957669915184127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13183071df07%3A0x4e63f6f2f9bd8ea0!2sThops%20Tech%20Career%20Solutions!5e0!3m2!1sen!2sin!4v1789883254303!5m2!1sen!2sin"
-      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  </section>
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+
+      <p class="line">MY WORK</p>
+
+      <h2>My HTML Projects</h2>
+
+      <p>Explore different projects built during my HTML learning journey.</p>
+
+      <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+
+          <img src="images3/multi.png" alt="Multimedia Blog">
+
+          <span class="project-number">PROJECT 01</span>
+
+          <h3>Multimedia Blog</h3>
+
+          <p>Tags: audio, video, src, img, pre, controls, loop, strong</p>
+
+          <a href="index1.html">➜ Click here</a>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+
+          <img src="images3/webtech.jpeg" alt="Web Technologies">
+
+          <span class="project-number">PROJECT 02</span>
+
+          <h3>Web Technologies</h3>
+
+          <p>Tags: ol, ul, dl, dt, nested lists</p>
+
+          <a href="list.html">➜ Click here</a>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+
+          <img src="images3/time.png" alt="Course Time Table">
+
+          <span class="project-number">PROJECT 03</span>
+
+          <h3>Course Time Table</h3>
+
+          <p>Tags: table, caption, tr, th, rowspan, colspan, border</p>
+
+          <a href="test.html">➜ Click here</a>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article class="project-card">
+
+          <img src="images3/portfolio.jpeg" alt="Developer Portfolio">
+
+          <span class="project-number">PROJECT 04</span>
+
+          <h3>Developer Portfolio</h3>
+
+          <p>Tags: nav, section, blockquote, cite, footer, mark, sup, sub</p>
+
+          <a href="https://github.com/sunil-1-dev" target="_blank" rel="noopener noreferrer">
+            ➜ Click here
+          </a>
+
+        </article>
+
+
+        <!-- PROJECT 5 -->
+        <article class="project-card">
+
+          <img src="images3/form.jpeg" alt="Course Registration Form">
+
+          <span class="project-number">PROJECT 05</span>
+
+          <h3>Course Registration Form</h3>
+
+          <p>Tags: form, fieldset, legend, label, input, select, option, textarea</p>
+
+          <a href="frontend/forms.html">➜ Click here</a>
+
+        </article>
+
+
+        <!-- PROJECT 6 -->
+        <article class="project-card">
+
+          <img src="images3/travel.jpeg" alt="Travel Guide">
+
+          <span class="project-number">PROJECT 06</span>
+
+          <h3>Travel Guide</h3>
+
+          <p>Tags: header, nav, main, article, footer, iframe, img, form</p>
+
+          <a href="html_proj1.html">➜ Click here</a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="career">
+
+      <h2>Ready to Start Your Web Development Journey?</h2>
+
+      <p>Join THOPSTECH Career Solutions today and learn HTML from the best.</p>
+
+      <p>Your journey to becoming a web developer starts here!</p>
+
+      <a href="#projects">🚀 Explore My Projects</a>
+
+    </section>
+
+
+    <!-- WEBSITE SHOWCASE -->
+    <section class="showcase" id="website">
+
+      <p class="line">THOPSTECH SHOWCASE</p>
+
+      <h2>Official THOPSTECH CAREER SOLUTIONS Website</h2>
+
+      <p>Visit the official website to explore courses and more.</p>
+
+      <div class="showcase-card">
+
+        <img id="logo" src="images3/logo.png" alt="THOPSTECH Logo">
+
+        <p class="tagline">Gamify Learning, Simplify Employment</p>
+
+        <a id="a" href="https://thopstech.in/" target="_blank" rel="noopener noreferrer">
+          👉 Visit Official THOPSTECH Website
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- LOCATION -->
+    <section class="location" id="location">
+
+      <p class="line">FIND US</p>
+
+      <h2>THOPSTECH CAREER SOLUTIONS</h2>
+
+      <p>Find us on the map:</p>
+
+      <div class="map-container">
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.221556893606!2d77.69834437478053!3d12.957669915184127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13183071df07%3A0x4e63f6f2f9bd8ea0!2sThops%20Tech%20Career%20Solutions!5e0!3m2!1sen!2sin!4v1789883254303!5m2!1sen!2sin"
+          loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="THOPSTECH location">
+        </iframe>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <p>© 2026 K. Sunil | HTML Learning Project</p>
+
+    <p>Built with using HTML5 and CSS</p>
+
+  </footer>
+
+</body>
 
 </html>
