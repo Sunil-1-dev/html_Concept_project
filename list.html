@@ -1,144 +1,287 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>list</title>
+
+    <title>HTML Lists | K. Sunil</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="list.css">
 </head>
+
 <body>
-    <h2>List in HTML5</h2>
-    <ol >
-        <li>Unordered List-Web Development Technologies
-            <ul type="disc">
-                <li>Responsive Web Design</li>
-                <li>RESTFUL APIs</li>
-                <li>Version Control (git and github)</li>
-                <li>web performance optimization</li>
-                <li>cross-browser compatibility</li>
-            </ul>
-        </li>
 
-        <li>
-            Ordered List-Software Development life cycle(SDLC)
-            
-            <ol>
-                <li>Requirement Analysis</li>
-                <li>System Design</li>
-                <li>Implementation</li>
-                <li>Deployment</li>
-                <li>Testing</li>
-                <li>maintenance</li>
-            </ol>
-        </li>
+    <!-- HEADER -->
 
-        <li>
-            Nested list-full stack development roadmap
+    <header class="header">
 
-            <ul type="disc">
-                <li>
-                    frontend technologies
-                    <ul type="disc">
-                        <li>HTML5</li>
-                        <li>CSS3
-                            <ul type="disc">
-                                <li>flexbox</li>
-                                <li>grid layout</li>
-                            </ul>
-                        </li>
+        <div class="header-content">
+            <span class="badge">HTML5 CONCEPTS</span>
 
-                        <li>
-                            javascript(ES6+)
-                            <ul type="disc">
-                                <li>DOM Manupulation</li>
-                                <li>Event handling</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </li>
+            <h1>Lists in HTML5</h1>
 
-                <li>
-                    Backend technologies
-                    <ul type="disc">
-                        <li>
-                            java
-                            <ul type="disc">
-                                <li>
-                                    spring Boot
-                                </li>
-                            </ul>
-                        </li>
-                        <li>
-                            python
-                            <ul type="disc">
-                                <li>
-                                    flask
-                                </li>
-                            </ul>
-                        </li>
-                    </ul>
-                </li>
-            </ul>
-        </li>
+            <p>Explore ordered, unordered, nested and description lists.</p>
+        </div>
 
-        <li>
-            ordered+nested list-project execution steps
-            <ol>
-                <li>
-                    planning
-                    <ol>
-                        <li>
-                            define project scope
-                        </li>
-                        <li>
-                            Identify tools and technique
-                        </li>
-                    </ol>
-                </li>
-                <li>
-                    Development
-                    <ol>
-                        <li>frontend Development</li>
-                        <li>backend Development</li>
-                    </ol>
-                </li>
-                <li>
-                    Testing and Review
-                    <ul type="none">
-                        <li>Unit testing</li>
-                        <li>Bug fixing</li>
-                    </ul>
-                </li>
-                <li>Final Deployment</li>
-            </ol>
-        </li>
-        <li>
-            Description list-Core web technologies
-            <ul type="none">
-                <li>HTML
-                    <ul type="none">
-                        <li>
-                            Defines the structure of web pages
-                        </li>
-                    </ul>
-                </li>
-                <li>
-                    CSS3
-                    <ul type="none">
-                        <li>
-                            Controls the layout,color,fonts
-                        </li>
-                    </ul>
-                </li>
-                <li>
-                    javascript
-                    <ul type="none">
-                        <li>
-                            adds interaction
-                        </li>
-                    </ul>
-                </li>
-            </ul>
-        </li>
-    </ol>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <div class="intro">
+            <h2>Understanding HTML Lists</h2>
+            <p>
+                HTML lists help organize information into structured,
+                readable and meaningful content.
+            </p>
+        </div>
+
+
+        <div class="list-grid">
+
+
+            <!-- CARD 1 -->
+
+            <section class="list-card">
+
+                <div class="card-heading">
+                    <span class="number">01</span>
+                    <h2>Unordered List</h2>
+                </div>
+
+                <p class="description">
+                    Web Development Technologies
+                </p>
+
+                <ul class="disc-list">
+                    <li>Responsive Web Design</li>
+                    <li>RESTFUL APIs</li>
+                    <li>Version Control (Git and GitHub)</li>
+                    <li>Web Performance Optimization</li>
+                    <li>Cross-Browser Compatibility</li>
+                </ul>
+
+            </section>
+
+
+            <!-- CARD 2 -->
+
+            <section class="list-card">
+
+                <div class="card-heading">
+                    <span class="number">02</span>
+                    <h2>Ordered List</h2>
+                </div>
+
+                <p class="description">
+                    Software Development Life Cycle (SDLC)
+                </p>
+
+                <ol>
+                    <li>Requirement Analysis</li>
+                    <li>System Design</li>
+                    <li>Implementation</li>
+                    <li>Deployment</li>
+                    <li>Testing</li>
+                    <li>Maintenance</li>
+                </ol>
+
+            </section>
+
+
+            <!-- CARD 3 -->
+
+            <section class="list-card">
+
+                <div class="card-heading">
+                    <span class="number">03</span>
+                    <h2>Nested List</h2>
+                </div>
+
+                <p class="description">
+                    Full Stack Development Roadmap
+                </p>
+
+                <ul class="disc-list">
+
+                    <li>
+                        <strong>Frontend Technologies</strong>
+
+                        <ul>
+                            <li>HTML5</li>
+
+                            <li>
+                                CSS3
+
+                                <ul>
+                                    <li>Flexbox</li>
+                                    <li>Grid Layout</li>
+                                </ul>
+
+                            </li>
+
+                            <li>
+                                JavaScript (ES6+)
+
+                                <ul>
+                                    <li>DOM Manipulation</li>
+                                    <li>Event Handling</li>
+                                </ul>
+
+                            </li>
+
+                        </ul>
+                    </li>
+
+
+                    <li>
+                        <strong>Backend Technologies</strong>
+
+                        <ul>
+
+                            <li>
+                                Java
+
+                                <ul>
+                                    <li>Spring Boot</li>
+                                </ul>
+
+                            </li>
+
+                            <li>
+                                Python
+
+                                <ul>
+                                    <li>Flask</li>
+                                </ul>
+
+                            </li>
+
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- CARD 4 -->
+
+            <section class="list-card">
+
+                <div class="card-heading">
+                    <span class="number">04</span>
+                    <h2>Ordered + Nested List</h2>
+                </div>
+
+                <p class="description">
+                    Project Execution Steps
+                </p>
+
+                <ol>
+
+                    <li>
+                        <strong>Planning</strong>
+
+                        <ol>
+                            <li>Define Project Scope</li>
+                            <li>Identify Tools and Techniques</li>
+                        </ol>
+
+                    </li>
+
+
+                    <li>
+                        <strong>Development</strong>
+
+                        <ol>
+                            <li>Frontend Development</li>
+                            <li>Backend Development</li>
+                        </ol>
+
+                    </li>
+
+
+                    <li>
+                        <strong>Testing and Review</strong>
+
+                        <ul class="no-marker">
+                            <li>Unit Testing</li>
+                            <li>Bug Fixing</li>
+                        </ul>
+
+                    </li>
+
+
+                    <li>
+                        <strong>Final Deployment</strong>
+                    </li>
+
+                </ol>
+
+            </section>
+
+
+            <!-- CARD 5 -->
+
+            <section class="list-card description-card">
+
+                <div class="card-heading">
+                    <span class="number">05</span>
+                    <h2>Description List</h2>
+                </div>
+
+                <p class="description">
+                    Core Web Technologies
+                </p>
+
+                <dl>
+
+                    <div class="description-item">
+                        <dt>HTML</dt>
+                        <dd>Defines the structure of web pages.</dd>
+                    </div>
+
+                    <div class="description-item">
+                        <dt>CSS3</dt>
+                        <dd>Controls the layout, colors and fonts.</dd>
+                    </div>
+
+                    <div class="description-item">
+                        <dt>JavaScript</dt>
+                        <dd>Adds interaction and dynamic functionality.</dd>
+                    </div>
+
+                </dl>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>© 2026 K. Sunil | HTML Learning Project</p>
+
+        <p>Built with using HTML5 and CSS</p>
+
+    </footer>
+
 </body>
+
 </html>

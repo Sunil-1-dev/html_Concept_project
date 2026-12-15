@@ -1,0 +1,365 @@
+
+/* =====================================
+   GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    background: linear-gradient(135deg, #0E3659, #164d76);
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.header-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.header h1 {
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 15px 0;
+}
+
+.header p {
+    color: #dce8f2;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    color: #0E3659;
+    font-size: clamp(23px, 3vw, 30px);
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   LIST GRID
+===================================== */
+
+.list-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =====================================
+   LIST CARDS
+===================================== */
+
+.list-card {
+    min-width: 0;
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: 0.3s ease;
+}
+
+.list-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(14, 54, 89, 0.10);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.card-heading h2 {
+    font-size: 19px;
+    color: #0E3659;
+}
+
+.number {
+    min-width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #b64010;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.description {
+    font-size: 13px;
+    font-weight: 600;
+    color: #b64010;
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e8eeee;
+}
+
+
+/* =====================================
+   LIST STYLING
+===================================== */
+
+.list-card ul,
+.list-card ol {
+    padding-left: 25px;
+    font-size: 14px;
+}
+
+.list-card li {
+    padding: 3px 0;
+    padding-left: 4px;
+    overflow-wrap: anywhere;
+}
+
+.list-card li::marker {
+    color: #b64010;
+    font-weight: 600;
+}
+
+.list-card ul ul,
+.list-card ol ol,
+.list-card ol ul {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.list-card strong {
+    color: #0E3659;
+}
+
+
+/* =====================================
+   NESTED LISTS
+===================================== */
+
+.disc-list {
+    list-style-type: disc;
+}
+
+.disc-list ul {
+    list-style-type: circle;
+}
+
+.disc-list ul ul {
+    list-style-type: square;
+}
+
+.no-marker {
+    list-style: none;
+    padding-left: 20px !important;
+}
+
+
+/* =====================================
+   DESCRIPTION LIST
+===================================== */
+
+.description-card dl {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.description-item {
+    padding: 15px;
+    background: #eef5f6;
+    border-left: 4px solid #b64010;
+    border-radius: 6px;
+}
+
+.description-item dt {
+    color: #0E3659;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.description-item dd {
+    color: #555;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: #0E3659;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin: 5px;
+    color: #dce8f2;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .list-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .list-card {
+        padding: 22px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 45px 15px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    .intro {
+        margin-bottom: 25px;
+    }
+
+    .intro p {
+        font-size: 13px;
+    }
+
+    .list-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .list-card {
+        padding: 22px 18px;
+    }
+
+    .card-heading h2 {
+        font-size: 17px;
+    }
+
+    .list-card ul,
+    .list-card ol {
+        font-size: 13px;
+        padding-left: 22px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .footer p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media (max-width: 350px) {
+
+    .list-card {
+        padding: 17px 13px;
+    }
+
+    .card-heading {
+        gap: 8px;
+    }
+
+    .card-heading h2 {
+        font-size: 15px;
+    }
+
+    .list-card ul,
+    .list-card ol {
+        font-size: 12px;
+        padding-left: 19px;
+    }
+
+}

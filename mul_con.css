@@ -1,0 +1,263 @@
+
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+/* HEADER */
+
+.header {
+    background: #0E3659;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #dce8f2;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+
+/* CONTENT CARDS */
+
+.content-card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.content-card h2 {
+    color: #0E3659;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.content-card h3 {
+    color: #b64010;
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.content-card p {
+    margin: 14px 0;
+    font-size: 15px;
+    overflow-wrap: break-word;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #7ABCC5;
+    margin: 20px 0;
+}
+
+.email {
+    color: #b64010;
+}
+
+
+/* FORMATTING EXAMPLES */
+
+.format-examples {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.format-box {
+    padding: 18px 10px;
+    background: #eef5f6;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.format-box h3 {
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+.format-box p {
+    margin: 0;
+    font-size: 19px;
+}
+
+
+/* IMAGE */
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.image-container img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+/* AUDIO AND VIDEO */
+
+.media-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+audio {
+    display: block;
+    width: 100%;
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #111;
+    border-radius: 10px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #0E3659;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .content-card {
+        padding: 25px;
+    }
+
+    .format-examples {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 25px 12px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .content-card {
+        padding: 18px 15px;
+        margin-bottom: 18px;
+    }
+
+    .content-card h2 {
+        font-size: 19px;
+    }
+
+    .content-card p {
+        font-size: 13px;
+    }
+
+    .format-examples {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .format-box {
+        padding: 15px 5px;
+    }
+
+    .image-container img {
+        max-width: 100%;
+    }
+
+    video {
+        border-radius: 6px;
+    }
+
+    .footer p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 350px) {
+
+    .content-card {
+        padding: 15px 10px;
+    }
+
+    .format-examples {
+        grid-template-columns: 1fr;
+    }
+
+}
