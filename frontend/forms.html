@@ -1,177 +1,215 @@
+
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>forms</title>
-  </head>
-  <body>
-    <h1>Form practice</h1>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms Practice</title>
 
-      <form action="http://localhost:8000/register" method="POST">
-      <fieldset>
-        <legend>User Information</legend>
-        <br />
+    <link rel="stylesheet" href="forms.css">
 
-        <table cellspacing="10px">
-          <tr>
-            <td><label for="firstname">First Name</label></td>
-            <td>
-              <input
-                type="text"
-                id="firstname"
-                name="firstname"
-                placeholder="ex. Sunil"
-              />
-            </td>
-          </tr>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
 
-          <tr>
-            <td><label for="surname">Surname</label></td>
-            <td>
-              <input
-                type="text"
-                id="surname"
-                name="surname"
-                placeholder="Khadka"
-              />
-            </td>
-          </tr>
+<body>
 
-          <tr>
-            <td><label for="phno">Mobile Number</label></td>
-            <td>
-              <input type="tel" id="phno" name="phno" placeholder="8296145774" required/>
-            </td>
-          </tr>
+    <header class="page-header">
+        <span class="eyebrow">HTML5 PRACTICE</span>
+        <h1>Forms Practice</h1>
+        <p>Explore HTML form elements, input types and form submission.</p>
+    </header>
 
-          <tr>
-            <td><label for="email">Email</label></td>
-            <td>
-              <input type="email" id="email" name="email" placeholder="khadkasunil107@gmail.com" required/>
-            </td>
-          </tr>
+    <main class="container">
 
-          <tr>
-            <td><label for="password">Password</label></td>
-            <td>
-              <input type="password" id="password" name="password" required />
-            </td>
-          </tr>
+        <!-- User Information Form -->
+        <section class="form-card">
+            <div class="card-heading">
+                <span class="step">01</span>
+                <div>
+                    <h2>User Information</h2>
+                    <p>Practice different HTML input types and controls.</p>
+                </div>
+            </div>
 
-          <tr>
-            <td><label for="confirmPassword">Confirm Password</label></td>
-            <td>
-              <input
-                type="password"
-                id="confirmPassword"
-                name="confirmPassword"
-                required
-              />
-            </td>
-          </tr>
+            <form action="http://localhost:8000/register" method="POST" enctype="multipart/form-data">
 
-          <tr>
-            <td><label for="dob">Date of Birth</label></td>
-            <td>
-              <input type="date" id="dob" name="dob" />
-            </td>
-          </tr>
+                <fieldset>
+                    <legend>Personal Details</legend>
 
-          <tr>
-            <td><label for="age">Age</label></td>
-            <td>
-              <input type="number" id="age" name="age" />
-            </td>
-          </tr>
+                    <div class="form-grid">
 
-          <tr>
-            <td>Gender</td>
-            <td>
-              <input type="radio" id="male" name="gender" value="M" />
-              <label for="male">Male</label>
+                        <div class="form-group">
+                            <label for="firstname">First Name</label>
+                            <input type="text" id="firstname" name="firstname" placeholder="e.g. Sunil">
+                        </div>
 
-              <input type="radio" id="female" name="gender" value="F" />
-              <label for="female">Female</label>
+                        <div class="form-group">
+                            <label for="surname">Surname</label>
+                            <input type="text" id="surname" name="surname" placeholder="e.g. Khadka">
+                        </div>
 
-              <input type="radio" id="others" name="gender" value="O" />
-              <label for="others">Others</label>
-            </td>
-          </tr>
+                        <div class="form-group">
+                            <label for="phno">Mobile Number</label>
+                            <input type="tel" id="phno" name="phno" placeholder="Enter mobile number" required>
+                        </div>
 
-          <tr>
-            <td><label for="country">Select Country</label></td>
-            <td>
-              <select id="country" name="country">
-                <option value="india">India</option>
-                <option value="nepal">Nepal</option>
-                <option value="usa">USA</option>
-              </select>
-            </td>
-          </tr>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                        </div>
 
-          <tr>
-            <td><label for="file">Upload Picture</label></td>
-            <td>
-              <input type="file" id="file" name="file" />
-            </td>
-          </tr>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
 
-          <tr>
-            <td>
-              <button type="reset">Reset</button>
-              <button type="submit">Submit</button>
-            </td>
-          </tr>
-        </table>
-      </fieldset>
-    </form>
-    <br>
-    <br>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        </div>
 
-    <form action="http://localhost:8000/course" method="POST">
-    <fieldset>
-      <legend>Courses Details</legend>
-        <table cellspacing="10px">
-        <tr>
-          <td><label for="" name="">Select Course</label></td>
-          <td>
-            <select name="course" id="">
-              <option value="java">Java Full Stack</option>
-              <option value="py">python</option>
-              <option value="cpp">c++</option>
-            </select>
-          </td>
-        </tr>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob">
+                        </div>
 
-        <tr>
-          <td><label for="">Delivery mode</label></td>
-          <td>
-            <input type="radio" name="delivery" id="" value="on" />online
-            <input type="radio" name="delivery" id="" value="off" checked/>offline
-          </td>
-        </tr>
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" min="1" max="120">
+                        </div>
 
-        <tr>
-          <td><label for="">Institute Name</label></td>
-          <td><input type="text" name="iname" id="" placeholder="THOPSTECH"/></td>
-        </tr>
+                        <div class="form-group full-width">
+                            <label>Gender</label>
 
-        <tr>
-          <td><label for="">Comments</label></td>
-          <td>
-            <textarea name="comments" id="" rows="8" cols="20" placeholder="Type here"></textarea>
-          </td>
-        </tr> 
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" id="male" name="gender" value="M">
+                                    Male
+                                </label>
 
-        <tr>
-            <td><button type="reset">Reset</button>
-            <button type="submit">Submit</button></td>
-        </tr>
-        
-        </table>
-    
-      </form>
-    </fieldset>
-  </body>
+                                <label>
+                                    <input type="radio" id="female" name="gender" value="F">
+                                    Female
+                                </label>
+
+                                <label>
+                                    <input type="radio" id="others" name="gender" value="O">
+                                    Others
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="country">Select Country</label>
+                            <select id="country" name="country">
+                                <option value="">Choose Country</option>
+                                <option value="india">India</option>
+                                <option value="nepal">Nepal</option>
+                                <option value="usa">USA</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="file">Upload Picture</label>
+                            <input type="file" id="file" name="file" accept="image/*">
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="reset-btn">Reset</button>
+                        <button type="submit" class="submit-btn">Submit Information</button>
+                    </div>
+
+                </fieldset>
+            </form>
+        </section>
+
+
+        <!-- Course Details Form -->
+        <section class="form-card">
+            <div class="card-heading">
+                <span class="step">02</span>
+                <div>
+                    <h2>Course Details</h2>
+                    <p>Practice dropdowns, radio buttons and text areas.</p>
+                </div>
+            </div>
+
+            <form action="http://localhost:8000/course" method="POST">
+
+                <fieldset>
+                    <legend>Course Information</legend>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="course">Select Course</label>
+                            <select name="course" id="course">
+                                <option value="java">Java Full Stack</option>
+                                <option value="py">Python</option>
+                                <option value="cpp">C++</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Delivery Mode</label>
+
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="delivery" value="on">
+                                    Online
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="delivery" value="off" checked>
+                                    Offline
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="iname">Institute Name</label>
+                            <input type="text" name="iname" id="iname" placeholder="Enter institute name">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="comments">Comments</label>
+                            <textarea name="comments" id="comments" rows="5" placeholder="Write your comments here..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="reset-btn">Reset</button>
+                        <button type="submit" class="submit-btn">Submit Course</button>
+                    </div>
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Keep Learning. Keep Building. Keep Growing.</p>
+    </footer>
+
+    <script>
+        const form = document.querySelector('form[action="http://localhost:8000/register"]');
+
+        form.addEventListener('submit', function(event) {
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+
+            if (password !== confirmPassword) {
+                event.preventDefault();
+                alert('Passwords do not match!');
+            }
+        });
+    </script>
+
+</body>
 </html>
